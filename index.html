@@ -1,0 +1,1673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>A.I.D AUTO KEY STORE — The Right Key. The Right Fit.</title>
+<meta name="description" content="Quality automotive keys, smart keys, Xhorse VVDI tools, super chips, and accessories, with compatibility assistance before you order via WhatsApp." />
+<meta name="theme-color" content="#090B0E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+  /* ==========================================================================
+     A.I.D AUTO KEY STORE — Design System
+     Obsidian / White / Cobalt Blue / Hairline Neutrals
+     ========================================================================== */
+  :root {
+    --obsidian: #090B0E;
+    --obsidian-soft: #12151B;
+    --surface: #F4F6F9;
+    --white: #FFFFFF;
+
+    --ink: #0F131A;
+    --ink-muted: #565F6E;
+    --ink-light: #F5F7FA;
+    --ink-light-muted: rgba(245, 247, 250, 0.7);
+
+    --cobalt: #0057FF;
+    --cobalt-hover: #0044CC;
+    --cobalt-tint: rgba(0, 87, 255, 0.08);
+    --wa: #169C4E;
+    --wa-hover: #128040;
+    --danger: #B3261E;
+
+    --line: #E2E6ED;
+    --line-strong: #C5CCD8;
+    --line-dark: rgba(255, 255, 255, 0.14);
+
+    --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    --max-w: 1320px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; background: var(--obsidian); font-size: 16px; }
+  body {
+    font-family: var(--font-sans);
+    background: var(--white);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+  img { display: block; max-width: 100%; }
+  button, input, select, textarea { font: inherit; color: inherit; }
+  button { cursor: pointer; background: none; border: 0; }
+  a { color: inherit; text-decoration: none; }
+  ul { list-style: none; }
+  :focus-visible { outline: 2px solid var(--cobalt); outline-offset: 2px; }
+  .hidden { display: none !important; }
+
+  .container {
+    width: 100%;
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 0 clamp(20px, 4vw, 48px);
+  }
+
+  .eyebrow {
+    font-family: var(--font-display);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--cobalt);
+    display: inline-block;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+  }
+
+  .section-title { font-size: clamp(1.75rem, 3.2vw, 2.65rem); }
+
+  /* Subtle entrance animations */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .view { animation: fadeUp 0.4s var(--ease) both; }
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+  }
+  .reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+  /* ==========================================================================
+     BUTTONS
+     ========================================================================== */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    padding: 12px 22px;
+    background: var(--cobalt);
+    color: var(--white);
+    border: 1px solid var(--cobalt);
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease);
+  }
+  .btn:hover { background: var(--cobalt-hover); border-color: var(--cobalt-hover); transform: translateY(-1px); }
+  .btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
+  .btn-sm { min-height: 38px; padding: 8px 14px; font-size: 0.68rem; }
+  .btn-full { width: 100%; }
+  .btn-dark { background: var(--obsidian); border-color: var(--obsidian); color: var(--white); }
+  .btn-dark:hover { background: #1E232D; border-color: #1E232D; }
+  .btn-outline { background: transparent; color: var(--ink); border-color: var(--line-strong); }
+  .btn-outline:hover { background: var(--surface); border-color: var(--ink); color: var(--ink); }
+  .btn-outline-light { background: transparent; color: var(--white); border-color: rgba(255,255,255,0.32); }
+  .btn-outline-light:hover { background: rgba(255,255,255,0.1); border-color: var(--white); color: var(--white); }
+  .btn-wa { background: var(--wa); border-color: var(--wa); color: var(--white); }
+  .btn-wa:hover { background: var(--wa-hover); border-color: var(--wa-hover); }
+
+  .text-link {
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--cobalt);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: opacity 0.2s ease;
+  }
+  .text-link:hover { opacity: 0.72; text-decoration: underline; text-underline-offset: 4px; }
+
+  /* ==========================================================================
+     HEADER
+     ========================================================================== */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 900;
+    height: 68px;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+    color: var(--ink);
+  }
+  .header-inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+  .brand b {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: var(--obsidian);
+  }
+  .brand small {
+    font-family: var(--font-display);
+    font-size: 0.52rem;
+    font-weight: 600;
+    letter-spacing: 0.24em;
+    color: var(--ink-muted);
+    margin-top: 3px;
+  }
+
+  .main-nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+  .nav-link {
+    font-family: var(--font-display);
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    padding: 6px 0;
+    position: relative;
+    transition: color 0.2s ease;
+    white-space: nowrap;
+  }
+  .nav-link:hover, .nav-link.active { color: var(--ink); }
+  .nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: -2px;
+    height: 2px;
+    background: var(--cobalt);
+  }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .cart-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 0 14px;
+    border: 1px solid var(--line-strong);
+    background: var(--white);
+    font-family: var(--font-display);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: border-color 0.2s ease, background 0.2s ease;
+  }
+  .cart-trigger:hover { border-color: var(--obsidian); background: var(--surface); }
+  .cart-trigger svg { width: 17px; height: 17px; }
+  .cart-badge {
+    min-width: 20px;
+    height: 20px;
+    padding: 0 5px;
+    background: var(--cobalt);
+    color: var(--white);
+    font-size: 0.66rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 0;
+  }
+
+  .menu-btn {
+    display: none;
+    width: 42px;
+    height: 42px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--line-strong);
+  }
+  .menu-btn svg { width: 20px; height: 20px; }
+
+  .mobile-menu {
+    position: fixed;
+    top: 68px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 890;
+    background: var(--white);
+    padding: 28px clamp(20px, 4vw, 48px);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    opacity: 0;
+    transform: translateY(-8px);
+    pointer-events: none;
+    transition: opacity 0.25s ease, transform 0.25s var(--ease);
+  }
+  .mobile-menu.open { opacity: 1; transform: translateY(0); pointer-events: auto; }
+  .mobile-menu a {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    font-weight: 600;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  /* ==========================================================================
+     HERO — Seamless Full-Bleed Obsidian Stage
+     ========================================================================== */
+  .hero {
+    position: relative;
+    background: var(--obsidian);
+    color: var(--ink-light);
+    min-height: clamp(540px, 76vh, 720px);
+    display: flex;
+    align-items: center;
+    padding: clamp(64px, 8vw, 108px) 0;
+    border-bottom: 1px solid var(--line-dark);
+    overflow: hidden;
+  }
+
+  .hero-bg-media {
+    position: absolute;
+    inset: 0;
+    left: 28%;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .hero-bg-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right center;
+    opacity: 0.96;
+  }
+
+  /* Soft gradient fade so the image melts seamlessly into the obsidian background */
+  .hero-bg-media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, var(--obsidian) 0%, rgba(9, 11, 14, 0.85) 18%, rgba(9, 11, 14, 0.15) 52%, transparent 100%),
+      linear-gradient(180deg, rgba(9, 11, 14, 0.55) 0%, transparent 20%, transparent 80%, var(--obsidian) 100%);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 560px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.6rem, 5.4vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.03;
+    letter-spacing: -0.03em;
+    margin: 14px 0 18px;
+    color: var(--white);
+  }
+
+  .hero p.lead {
+    color: var(--ink-light-muted);
+    font-size: clamp(1rem, 1.3vw, 1.12rem);
+    max-width: 480px;
+    margin-bottom: 30px;
+  }
+
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  /* Mobile: stack cleanly so text stays completely legible */
+  @media (max-width: 820px) {
+    .hero {
+      min-height: auto;
+      padding: 48px 0 0;
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .hero-bg-media {
+      position: relative;
+      left: 0;
+      height: 280px;
+      margin-top: 32px;
+      order: 2;
+    }
+    .hero-bg-media img {
+      object-position: center;
+    }
+    .hero-bg-media::after {
+      background: linear-gradient(180deg, var(--obsidian) 0%, transparent 28%, transparent 82%, var(--obsidian) 100%);
+    }
+    .hero-content { order: 1; }
+  }
+
+  /* ==========================================================================
+     SECTIONS
+     ========================================================================== */
+  section.band { padding: clamp(60px, 8vw, 96px) 0; }
+  .band-white { background: var(--white); border-bottom: 1px solid var(--line); }
+  .band-surface { background: var(--surface); border-bottom: 1px solid var(--line); }
+  .band-dark { background: var(--obsidian); color: var(--ink-light); }
+
+  .section-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 36px;
+  }
+  .section-head p {
+    color: var(--ink-muted);
+    max-width: 540px;
+    margin-top: 8px;
+    font-size: 0.94rem;
+  }
+  .band-dark .section-head p { color: var(--ink-light-muted); }
+
+  /* Categories */
+  .cat-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+  }
+  .cat-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.2s ease, transform 0.25s var(--ease);
+  }
+  .cat-card:hover { border-color: var(--cobalt); transform: translateY(-2px); }
+  .cat-media {
+    aspect-ratio: 1 / 1;
+    background: var(--obsidian-soft);
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+  }
+  .cat-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s var(--ease);
+  }
+  .cat-card:hover .cat-media img { transform: scale(1.04); }
+  .cat-info { padding: 16px; }
+  .cat-info h3 { font-size: 1rem; margin-bottom: 4px; }
+  .cat-info p { font-size: 0.8rem; color: var(--ink-muted); }
+
+  /* Products */
+  .product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px 20px;
+  }
+  .card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.2s ease, box-shadow 0.25s ease;
+  }
+  .card:hover {
+    border-color: var(--line-strong);
+    box-shadow: 0 8px 24px rgba(9, 11, 14, 0.06);
+  }
+  .card-media {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    background: var(--surface);
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+  }
+  .card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s var(--ease);
+  }
+  .card:hover .card-media img { transform: scale(1.04); }
+  .badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: var(--obsidian);
+    color: var(--white);
+    font-family: var(--font-display);
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 4px 8px;
+  }
+  .card-body {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+  }
+  .card-cat {
+    font-family: var(--font-display);
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+  .card-body h3 { font-size: 0.98rem; line-height: 1.3; font-weight: 600; }
+  .card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-top: 2px;
+  }
+  .price { font-family: var(--font-display); font-size: 1rem; font-weight: 600; color: var(--obsidian); }
+  .stock-tag { font-size: 0.72rem; font-weight: 500; color: var(--wa); }
+  .stock-tag.out { color: var(--danger); }
+  .card-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 12px;
+  }
+  .card-actions .btn { flex: 1; }
+
+  /* Compatibility Section */
+  .compat-box {
+    background: var(--obsidian-soft);
+    border: 1px solid var(--line-dark);
+    padding: clamp(28px, 4vw, 48px);
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: clamp(24px, 4vw, 48px);
+    align-items: center;
+  }
+  .compat-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .compat-form-grid .full { grid-column: 1 / -1; }
+  .field-dark {
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 14px;
+    background: var(--obsidian);
+    border: 1px solid var(--line-dark);
+    color: var(--white);
+    font-size: 0.92rem;
+  }
+  .field-dark::placeholder { color: rgba(245, 247, 250, 0.45); }
+  .field-dark:focus { outline: none; border-color: var(--cobalt); }
+
+  /* Trust & Ordering */
+  .trust-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  .trust-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    padding: 24px;
+  }
+  .trust-num {
+    font-family: var(--font-display);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    color: var(--cobalt);
+    margin-bottom: 12px;
+    display: block;
+  }
+  .trust-card h3 { font-size: 1.1rem; margin-bottom: 8px; }
+  .trust-card p { font-size: 0.88rem; color: var(--ink-muted); }
+
+  /* Internal Page Headers & Controls */
+  .page-head {
+    padding: 52px 0 36px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+  }
+  .page-head p { color: var(--ink-muted); margin-top: 8px; max-width: 560px; }
+
+  .tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+  .tab {
+    min-height: 40px;
+    padding: 0 16px;
+    border: 1px solid var(--line-strong);
+    background: var(--white);
+    font-family: var(--font-display);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    transition: all 0.2s ease;
+  }
+  .tab:hover { border-color: var(--ink); color: var(--ink); }
+  .tab.active { background: var(--obsidian); border-color: var(--obsidian); color: var(--white); }
+
+  .filters {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .field {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 14px;
+    border: 1px solid var(--line-strong);
+    background: var(--white);
+    border-radius: 0;
+    font-size: 0.92rem;
+  }
+  .field:focus { outline: none; border-color: var(--cobalt); }
+  textarea.field { resize: vertical; }
+
+  /* Two-Column Layouts & Boxes */
+  .split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(28px, 5vw, 64px);
+    align-items: start;
+  }
+  .box {
+    background: var(--white);
+    border: 1px solid var(--line);
+    padding: clamp(22px, 3vw, 32px);
+  }
+  .box h3 { font-size: 1.2rem; margin-bottom: 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .chip {
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    padding: 7px 13px;
+    font-size: 0.84rem;
+    font-weight: 500;
+  }
+
+  /* Product Detail Page */
+  .pdp {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(28px, 5vw, 64px);
+    align-items: start;
+  }
+  .pdp-media {
+    aspect-ratio: 1 / 1;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    overflow: hidden;
+  }
+  .pdp-media img { width: 100%; height: 100%; object-fit: cover; }
+  .pdp-features { margin: 20px 0 24px; }
+  .pdp-features li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.92rem;
+    display: flex;
+    gap: 10px;
+  }
+  .pdp-features li::before { content: "✓"; color: var(--cobalt); font-weight: 700; }
+  .pdp-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .qty {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid var(--line-strong);
+    background: var(--white);
+    height: 44px;
+  }
+  .qty button { width: 40px; height: 100%; font-size: 1.1rem; font-weight: 500; }
+  .qty span { min-width: 36px; text-align: center; font-weight: 600; font-size: 0.92rem; }
+  .compat-note {
+    margin-top: 20px;
+    padding: 14px 16px;
+    background: var(--cobalt-tint);
+    border-left: 3px solid var(--cobalt);
+    font-size: 0.88rem;
+  }
+
+  /* Checkout */
+  .co-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 28px;
+    align-items: start;
+  }
+  .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .fg { margin-bottom: 16px; }
+  .fg label {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    color: var(--ink);
+  }
+  .sum-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 0.9rem;
+    color: var(--ink-muted);
+    margin-bottom: 10px;
+  }
+  .sum-line.total {
+    color: var(--obsidian);
+    font-family: var(--font-display);
+    font-size: 1.08rem;
+    font-weight: 700;
+    border-top: 1px solid var(--line);
+    padding-top: 12px;
+    margin-top: 12px;
+  }
+  .pay-note {
+    border: 1px solid var(--cobalt);
+    background: var(--cobalt-tint);
+    padding: 16px;
+    font-size: 0.88rem;
+  }
+
+  /* FAQ */
+  details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  summary::after { content: "+"; font-family: var(--font-display); color: var(--cobalt); font-size: 1.1rem; }
+  details[open] summary::after { content: "−"; }
+  details p { margin-top: 10px; color: var(--ink-muted); font-size: 0.9rem; }
+
+  /* Cart Drawer */
+  .backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(9, 11, 14, 0.55);
+    z-index: 1300;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+  }
+  .backdrop.open { opacity: 1; pointer-events: auto; }
+  .drawer {
+    position: fixed;
+    top: 0; right: 0; bottom: 0;
+    width: min(440px, 100vw);
+    background: var(--surface);
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%);
+    transition: transform 0.35s var(--ease);
+  }
+  .backdrop.open .drawer { transform: translateX(0); }
+  .d-head, .d-foot { padding: 20px 24px; background: var(--white); }
+  .d-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); }
+  .d-foot { border-top: 1px solid var(--line); }
+  .d-body { flex: 1; overflow-y: auto; padding: 8px 24px; }
+  .crow {
+    display: grid;
+    grid-template-columns: 68px 1fr auto;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: center;
+  }
+  .cthumb { width: 68px; height: 68px; background: var(--white); border: 1px solid var(--line); overflow: hidden; }
+  .cthumb img { width: 100%; height: 100%; object-fit: cover; }
+  .mini { display: inline-flex; align-items: center; border: 1px solid var(--line-strong); margin-top: 6px; background: var(--white); }
+  .mini button { width: 30px; height: 30px; font-weight: 600; }
+  .mini span { min-width: 28px; text-align: center; font-size: 0.85rem; }
+  .rm { font-size: 0.74rem; color: var(--danger); text-decoration: underline; margin-top: 6px; }
+
+  /* Toast */
+  .toast-wrap { position: fixed; bottom: 20px; right: 20px; z-index: 2000; display: flex; flex-direction: column; gap: 8px; }
+  .toast {
+    background: var(--obsidian);
+    color: var(--white);
+    border-left: 3px solid var(--cobalt);
+    padding: 12px 16px;
+    font-size: 0.85rem;
+    max-width: 340px;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.2);
+    animation: fadeUp 0.25s var(--ease) both;
+  }
+
+  /* Footer */
+  footer {
+    margin-top: auto;
+    background: var(--obsidian);
+    color: var(--ink-light-muted);
+    padding: 64px 0 28px;
+  }
+  .f-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1.1fr;
+    gap: 32px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--line-dark);
+  }
+  .f-brand b {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    letter-spacing: 0.16em;
+    color: var(--white);
+    display: block;
+    margin-bottom: 10px;
+  }
+  .f-title {
+    font-family: var(--font-display);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--white);
+    margin-bottom: 14px;
+  }
+  .f-grid li { margin-bottom: 9px; font-size: 0.88rem; }
+  .f-grid a:hover { color: var(--white); }
+  .f-bottom {
+    padding-top: 22px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 0.78rem;
+  }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .hero-grid, .compat-box, .split, .pdp, .co-layout { grid-template-columns: 1fr; }
+    .cat-grid { grid-template-columns: repeat(3, 1fr); }
+    .product-grid { grid-template-columns: repeat(3, 1fr); }
+    .trust-grid { grid-template-columns: repeat(2, 1fr); }
+    .f-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 820px) {
+    .main-nav { display: none; }
+    .menu-btn { display: inline-flex; }
+  }
+  @media (max-width: 640px) {
+    .cat-grid, .product-grid { grid-template-columns: repeat(2, 1fr); gap: 14px 12px; }
+    .trust-grid, .g2, .filters, .compat-form-grid, .f-grid { grid-template-columns: 1fr; }
+    .card-actions { flex-direction: column; }
+    .hero-cta .btn { width: 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#home" class="brand" aria-label="A.I.D AUTO KEY STORE Home">
+      <b>A.I.D</b>
+      <small>AUTO KEY STORE</small>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="#home" class="nav-link" data-nav="home">Home</a>
+      <a href="#shop" class="nav-link" data-nav="shop">Shop</a>
+      <a href="#categories" class="nav-link" data-nav="categories">Categories</a>
+      <a href="#compatibility" class="nav-link" data-nav="compatibility">Compatibility</a>
+      <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button type="button" class="cart-trigger" id="open-cart" aria-label="Open shopping cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M6 6h15l-1.5 9h-12z" />
+          <circle cx="9" cy="20" r="1.2" />
+          <circle cx="18" cy="20" r="1.2" />
+          <path d="M6 6L5 3H2" />
+        </svg>
+        <span class="cart-badge" id="cart-count">0</span>
+      </button>
+      <button type="button" class="menu-btn" id="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+  <a href="#home">Home</a>
+  <a href="#shop">Shop</a>
+  <a href="#categories">Categories</a>
+  <a href="#compatibility">Compatibility</a>
+  <a href="#delivery">Delivery &amp; FAQ</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<main id="app">
+
+  <!-- ==================== VIEW: HOME ==================== -->
+  <div id="view-home" class="view">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg-media" aria-hidden="true">
+        <img src="images/hero-key.jpg" data-fallback="AUTOMOTIVE KEY HARDWARE" alt="Smart car keys and automotive key programming hardware" />
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow" style="color:var(--ink-light-muted);">Automotive Keys &amp; Programming Hardware</span>
+          <h1>The Right Key.<br />The Right Fit.</h1>
+          <p class="lead">Quality automotive keys and accessories, with compatibility assistance to help you find the right solution for your vehicle.</p>
+          <div class="hero-cta">
+            <a href="#shop" class="btn">Explore Products</a>
+            <a href="#contact" class="btn btn-outline-light" data-wa="general" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="band band-white" id="section-categories">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Categories</span>
+            <h2 class="section-title" style="margin-top:8px;">Browse by product type</h2>
+            <p>Select a category to view available smart keys, programmers, chips, remotes, and accessories.</p>
+          </div>
+          <a href="#shop" class="text-link">View all products &rarr;</a>
+        </div>
+        <div class="cat-grid reveal" id="home-cats"></div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="band band-surface">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Catalogue</span>
+            <h2 class="section-title" style="margin-top:8px;">Featured Products</h2>
+            <p>Popular keys, tools, and accessories ready to order via WhatsApp.</p>
+          </div>
+          <a href="#shop" class="text-link">Open full catalogue &rarr;</a>
+        </div>
+        <div class="product-grid reveal" id="home-featured"></div>
+      </div>
+    </section>
+
+    <!-- COMPATIBILITY CHECKER -->
+    <section class="band band-dark" id="section-compatibility">
+      <div class="container">
+        <div class="compat-box reveal">
+          <div>
+            <span class="eyebrow" style="color:var(--cobalt);">Compatibility Checker</span>
+            <h2 class="section-title" style="margin:10px 0 14px;color:var(--white);">Verify fit before you pay.</h2>
+            <p style="color:var(--ink-light-muted);font-size:0.95rem;max-width:480px;">
+              Car keys and transponder chips depend on exact vehicle specifications. Share your make, model, and year so compatibility can be checked on WhatsApp before your order is confirmed.
+            </p>
+          </div>
+          <div class="compat-form-grid">
+            <input type="text" id="cf-make" class="field-dark" placeholder="Make (e.g. Toyota)" aria-label="Vehicle make" />
+            <input type="text" id="cf-model" class="field-dark" placeholder="Model (e.g. Camry)" aria-label="Vehicle model" />
+            <input type="text" id="cf-year" class="field-dark full" placeholder="Year (e.g. 2018)" aria-label="Vehicle year" />
+            <a href="#contact" id="cf-send" class="btn btn-wa full" target="_blank" rel="noopener">Check Compatibility on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST & ORDERING -->
+    <section class="band band-white">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">How It Works</span>
+            <h2 class="section-title" style="margin-top:8px;">Straightforward ordering, no account needed</h2>
+          </div>
+        </div>
+        <div class="trust-grid reveal">
+          <div class="trust-card">
+            <span class="trust-num">01 / ORDER</span>
+            <h3>Add items to cart</h3>
+            <p>Browse the catalogue, compare prices in Nigerian naira, and fill your cart without creating an account.</p>
+          </div>
+          <div class="trust-card">
+            <span class="trust-num">02 / CONFIRM</span>
+            <h3>Check compatibility</h3>
+            <p>Include your vehicle make, model, and year at checkout so fit can be confirmed on WhatsApp before payment.</p>
+          </div>
+          <div class="trust-card">
+            <span class="trust-num">03 / DELIVERY</span>
+            <h3>Delivery arrangements</h3>
+            <p>Delivery covers Nigeria and selected West African countries. Fees depend on location and are confirmed before dispatch.</p>
+          </div>
+          <div class="trust-card">
+            <span class="trust-num">04 / PAYMENT</span>
+            <h3>Payment arrangements</h3>
+            <p>There is no online card payment on this site. Payment on delivery is offered where available; otherwise arranged on WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & CONTACT PREVIEW -->
+    <section class="band band-surface">
+      <div class="container split reveal">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section-title" style="margin:8px 0 20px;">Common questions</h2>
+          <details open>
+            <summary>How do I place an order?</summary>
+            <p>Add items to your cart, go to checkout, fill in your delivery details, and tap &ldquo;Prepare WhatsApp Order&rdquo; to send your message.</p>
+          </details>
+          <details>
+            <summary>How do I know a key fits my car?</summary>
+            <p>Use the compatibility checker above or enter your car make, model, and year during checkout so compatibility can be checked before you pay.</p>
+          </details>
+          <details>
+            <summary>Do I pay online?</summary>
+            <p>No. Payment is arranged directly on WhatsApp — payment on delivery is available where supported.</p>
+          </details>
+          <details>
+            <summary>Do you deliver outside Nigeria?</summary>
+            <p>Delivery is available across Nigeria and to selected West African countries. Message us on WhatsApp to confirm your location.</p>
+          </details>
+        </div>
+
+        <div class="box">
+          <span class="eyebrow">Contact</span>
+          <h2 style="font-size:1.5rem;margin:8px 0 12px;">Need help finding a key?</h2>
+          <p style="color:var(--ink-muted);font-size:0.92rem;margin-bottom:20px;">Reach out directly on WhatsApp for compatibility questions, bulk enquiries, or delivery details.</p>
+          <a href="#contact" class="btn btn-wa btn-full" data-wa="general" target="_blank" rel="noopener" style="margin-bottom:12px;">Chat on WhatsApp</a>
+          <a href="#contact" class="btn btn-outline btn-full">Go to Contact Page</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== VIEW: SHOP ==================== -->
+  <div id="view-shop" class="view hidden">
+    <div class="page-head">
+      <div class="container">
+        <span class="eyebrow">Catalogue</span>
+        <h1 class="section-title" style="margin-top:8px;">Shop All Products</h1>
+        <p>Smart keys, Xhorse VVDI tools, super chips, remotes, and accessories.</p>
+      </div>
+    </div>
+    <section class="band band-white">
+      <div class="container">
+        <div class="tabs" id="shop-tabs" role="tablist" aria-label="Product categories"></div>
+        <div class="filters">
+          <input type="search" id="shop-q" class="field" placeholder="Search smart key, VVDI, chip, remote…" aria-label="Search products" />
+          <select id="shop-sort" class="field" aria-label="Sort products">
+            <option value="featured">Sort: Featured</option>
+            <option value="asc">Price: Low to High</option>
+            <option value="desc">Price: High to Low</option>
+          </select>
+        </div>
+        <div class="eyebrow" id="shop-meta" style="color:var(--ink-muted);margin-bottom:20px;"></div>
+        <div class="product-grid" id="shop-grid"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== VIEW: PRODUCT DETAIL ==================== -->
+  <div id="view-product" class="view hidden">
+    <section class="band band-white">
+      <div class="container">
+        <a href="#shop" class="text-link" style="margin-bottom:28px;">&larr; Back to Shop</a>
+        <div id="pdp"></div>
+        <div style="margin-top:72px;padding-top:40px;border-top:1px solid var(--line);">
+          <h2 class="section-title" style="font-size:1.75rem;margin-bottom:24px;">You may also need</h2>
+          <div class="product-grid" id="pdp-related"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== VIEW: CHECKOUT ==================== -->
+  <div id="view-checkout" class="view hidden">
+    <div class="page-head">
+      <div class="container">
+        <span class="eyebrow">Checkout</span>
+        <h1 class="section-title" style="margin-top:8px;">Complete your order on WhatsApp</h1>
+        <p>Enter your delivery details below to generate an itemized WhatsApp order message.</p>
+      </div>
+    </div>
+    <section class="band band-surface">
+      <div class="container" id="co-area">
+        <div class="co-layout">
+          <form id="co-form" class="box" autocomplete="on">
+            <h3>1. Delivery Details</h3>
+            <div class="g2">
+              <div class="fg"><label for="co-name">Full name *</label><input id="co-name" class="field" required /></div>
+              <div class="fg"><label for="co-phone">Phone / WhatsApp *</label><input id="co-phone" class="field" type="tel" required placeholder="+234 …" /></div>
+            </div>
+            <div class="g2">
+              <div class="fg"><label for="co-country">Country *</label><select id="co-country" class="field" required></select></div>
+              <div class="fg"><label for="co-state">State / Region *</label><input id="co-state" class="field" required placeholder="e.g. Kano, Lagos, Accra" /></div>
+            </div>
+            <div class="g2">
+              <div class="fg"><label for="co-city">City / Area *</label><input id="co-city" class="field" required /></div>
+              <div class="fg"><label for="co-address">Street address *</label><input id="co-address" class="field" required /></div>
+            </div>
+            <div class="fg"><label for="co-car">Vehicle (make, model, year)</label><input id="co-car" class="field" placeholder="e.g. Toyota Camry 2015 — helps confirm fit" /></div>
+            <div class="fg"><label for="co-notes">Notes (optional)</label><textarea id="co-notes" class="field" rows="2"></textarea></div>
+
+            <h3 style="margin:24px 0 12px;">2. Payment</h3>
+            <div class="pay-note">
+              <strong>Payment on delivery (where available)</strong>
+              <p style="color:var(--ink-muted);margin-top:4px;">We confirm availability, delivery fee, and payment arrangement on WhatsApp before dispatch.</p>
+            </div>
+            <button type="submit" class="btn btn-wa btn-full" style="margin-top:20px;">Prepare WhatsApp Order</button>
+          </form>
+
+          <aside class="box">
+            <h3>Order Summary</h3>
+            <div id="co-items"></div>
+            <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--line);">
+              <div class="sum-line"><span>Subtotal</span><span id="co-sub">₦0</span></div>
+              <div class="sum-line"><span>Delivery fee</span><span>Confirmed on WhatsApp</span></div>
+              <div class="sum-line total"><span>Items total</span><span id="co-total">₦0</span></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== VIEW: DELIVERY & FAQ ==================== -->
+  <div id="view-delivery" class="view hidden">
+    <div class="page-head">
+      <div class="container">
+        <span class="eyebrow">Delivery &amp; FAQ</span>
+        <h1 class="section-title" style="margin-top:8px;">Ordering, delivery &amp; payment</h1>
+      </div>
+    </div>
+    <section class="band band-white">
+      <div class="container split">
+        <div>
+          <h2 style="font-size:1.4rem;margin-bottom:10px;">Delivery Coverage</h2>
+          <p style="color:var(--ink-muted);font-size:0.92rem;">We deliver across Nigeria and to selected West African countries:</p>
+          <div class="chips" id="del-countries" style="margin-bottom:32px;"></div>
+          <h2 style="font-size:1.4rem;margin-bottom:10px;">Payment Arrangements</h2>
+          <p style="color:var(--ink-muted);font-size:0.92rem;">There is no online card checkout on this website. Payment on delivery is available where supported. For other locations, arrangements are confirmed on WhatsApp prior to dispatch.</p>
+        </div>
+        <div>
+          <h2 style="font-size:1.4rem;margin-bottom:8px;">Frequently Asked Questions</h2>
+          <details open><summary>How do I place an order?</summary><p>Add items to your cart, complete checkout, and send the generated order message on WhatsApp.</p></details>
+          <details><summary>How do I confirm key compatibility?</summary><p>Provide your vehicle make, model, and year via the Compatibility Checker or during checkout before payment.</p></details>
+          <details><summary>Can I order in bulk?</summary><p>Yes. Message us on WhatsApp with the products and quantities you need.</p></details>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==================== VIEW: CONTACT ==================== -->
+  <div id="view-contact" class="view hidden">
+    <div class="page-head">
+      <div class="container">
+        <span class="eyebrow">Contact</span>
+        <h1 class="section-title" style="margin-top:8px;">Contact A.I.D AUTO KEY STORE</h1>
+        <p>WhatsApp is the fastest way to reach us for orders and compatibility checks.</p>
+      </div>
+    </div>
+    <section class="band band-surface">
+      <div class="container co-layout">
+        <div class="box">
+          <h3>Send an Enquiry</h3>
+          <div class="g2">
+            <div class="fg"><label for="cnt-name">Your name</label><input id="cnt-name" class="field" /></div>
+            <div class="fg"><label for="cnt-topic">Topic</label>
+              <select id="cnt-topic" class="field">
+                <option>Product enquiry</option>
+                <option>Check key compatibility</option>
+                <option>Bulk / wholesale order</option>
+                <option>Delivery question</option>
+              </select>
+            </div>
+          </div>
+          <div class="fg"><label for="cnt-msg">Message</label><textarea id="cnt-msg" class="field" rows="4" placeholder="Include your vehicle make, model, and year for key enquiries."></textarea></div>
+          <a id="cnt-send" class="btn btn-wa" data-wa="general" href="#contact" target="_blank" rel="noopener">Send on WhatsApp</a>
+        </div>
+        <div class="box">
+          <h3>Direct Contact</h3>
+          <a class="btn btn-wa btn-full" data-wa="general" href="#contact" target="_blank" rel="noopener" style="margin-bottom:18px;">Chat on WhatsApp</a>
+          <div style="font-size:0.9rem;display:flex;flex-direction:column;gap:10px;">
+            <div><strong>WhatsApp:</strong> <span id="c-wa"></span></div>
+            <div id="c-email-row"><strong>Email:</strong> <span id="c-email"></span></div>
+            <div><strong>Location:</strong> <span id="c-loc"></span></div>
+            <div><strong>Website:</strong> <span id="c-site"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!-- CART DRAWER -->
+<div class="backdrop" id="cart-backdrop" aria-hidden="true">
+  <aside class="drawer" role="dialog" aria-modal="true" aria-label="Shopping cart">
+    <div class="d-head">
+      <div>
+        <h2 style="font-size:1.15rem;">Your Cart</h2>
+        <span class="eyebrow" style="color:var(--ink-muted);" id="cart-summary">0 items</span>
+      </div>
+      <button type="button" id="close-cart" style="font-size:1.5rem;padding:4px 10px;" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="d-body" id="cart-items"></div>
+    <div class="d-foot">
+      <div class="sum-line"><span>Subtotal</span><span id="cart-sub">₦0</span></div>
+      <div class="sum-line"><span>Delivery fee</span><span>Confirmed on WhatsApp</span></div>
+      <div style="display:flex;flex-direction:column;gap:8px;margin-top:14px;">
+        <button type="button" class="btn btn-full" id="go-checkout">Checkout on WhatsApp</button>
+        <button type="button" class="btn btn-outline btn-full btn-sm" id="keep-shopping">Continue Shopping</button>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<div class="toast-wrap" id="toasts" aria-live="polite"></div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="f-grid">
+      <div class="f-brand">
+        <b>A.I.D AUTO KEY STORE</b>
+        <p style="font-size:0.86rem;max-width:300px;">Smart keys, Xhorse VVDI tools, super chips, remotes, and accessories ordered via WhatsApp.</p>
+      </div>
+      <div>
+        <h3 class="f-title">Shop</h3>
+        <ul id="f-cats"></ul>
+      </div>
+      <div>
+        <h3 class="f-title">Support</h3>
+        <ul>
+          <li><a href="#compatibility">Compatibility Checker</a></li>
+          <li><a href="#delivery">Delivery &amp; FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="f-title">Order</h3>
+        <ul>
+          <li><a data-wa="general" href="#contact" target="_blank" rel="noopener">Chat on WhatsApp</a></li>
+          <li id="f-wa"></li>
+          <li id="f-site"></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>&copy; 2026 A.I.D AUTO KEY STORE.</span>
+      <span>Nigeria &middot; West Africa</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  const CONFIG = {
+    brand: "A.I.D AUTO KEY STORE",
+    domain: "aidautokeystore.com",
+    whatsapp: "",        // e.g. "2348012345678"
+    whatsappDisplay: "", // e.g. "+234 801 234 5678"
+    email: "",
+    location: "Nigeria",
+    currency: "₦",
+    countries: ["Nigeria", "Ghana", "Benin Republic", "Togo", "Côte d'Ivoire", "Niger"]
+  };
+
+  const CATS = [
+    { id: "smart",  name: "Smart Keys",          blurb: "Proximity & push-start",     img: "images/cat-smart.jpg" },
+    { id: "xhorse", name: "Xhorse & VVDI",       blurb: "Key programming tools",      img: "images/cat-vvdi.jpg" },
+    { id: "chips",  name: "Super Chips",         blurb: "Transponder & super chips",  img: "images/cat-chips.jpg" },
+    { id: "remote", name: "Remotes & Flip Keys", blurb: "Remote & flip sets",         img: "images/cat-remotes.jpg" },
+    { id: "acc",    name: "Accessories",         blurb: "Blades, shells & batteries", img: "images/cat-acc.jpg" }
+  ];
+
+  const PRODUCTS = [
+    { id: "p1",  cat: "smart",  name: "Xhorse XSCS00EN 4-Button Smart Key (Crystal Style)", price: 18000, was: null, img: "images/smart-key.jpg", tag: "Popular", featured: true, inStock: true,
+      desc: "Universal 4-button smart key with proximity function in a crystal-style finish. Works with a compatible Xhorse programmer.",
+      features: ["4 buttons with proximity function", "Crystal-style shell", "Programmed with compatible Xhorse tool", "Confirm car fit on WhatsApp"] },
+    { id: "p2",  cat: "smart",  name: "Universal Smart Remote Bundle (30 pcs)", price: 450000, was: null, img: "images/bundle-30.jpg", tag: "Bulk", featured: true, inStock: true,
+      desc: "Bulk bundle of 30 universal smart remotes for locksmiths and key shops.",
+      features: ["30-piece locksmith bundle", "Universal smart remotes", "Best value per key", "Message us for exact mix"] },
+    { id: "p3",  cat: "xhorse", name: "VVDI Key Tool Max", price: 650000, was: null, img: "images/vvdi-max.jpg", tag: "Pro Tool", featured: true, inStock: true,
+      desc: "Key programming tool in the Xhorse VVDI range for generating and programming remotes and keys.",
+      features: ["Remote generation & key programming", "Xhorse VVDI ecosystem", "Confirm activation details on WhatsApp"] },
+    { id: "p4",  cat: "xhorse", name: "VVDI Mini Key Tool", price: 280000, was: null, img: "images/vvdi-mini.jpg", tag: "", featured: true, inStock: true,
+      desc: "Compact Xhorse VVDI key programmer built for mobile locksmith jobs.",
+      features: ["Compact portable design", "Remote generation & programming", "Broad vehicle coverage"] },
+    { id: "p5",  cat: "chips",  name: "Xhorse VVDI Super Chip XT27A", price: 12000, was: null, img: "images/super-chip.jpg", tag: "", featured: true, inStock: true,
+      desc: "Configurable super chip that replaces multiple transponder types with a compatible VVDI tool.",
+      features: ["Replaces multiple transponder types", "Works with compatible VVDI tools", "Reliable signal response"] },
+    { id: "p6",  cat: "remote", name: "Universal Flip Remote Key (3 Button)", price: 9500, was: null, img: "images/flip-remote.jpg", tag: "", featured: true, inStock: true,
+      desc: "Universal 3-button flip remote key with folding blade.",
+      features: ["3-button flip design", "Folding key blade", "Requires cutting & programming"] },
+    { id: "p7",  cat: "remote", name: "Universal Wire Remote Key (3 Button)", price: 8000, was: null, img: "images/wire-remote.jpg", tag: "", featured: false, inStock: true,
+      desc: "Wire-style universal remote key for compatible vehicles.",
+      features: ["3-button remote", "Pairs with VVDI tools", "Confirm fit before ordering"] },
+    { id: "p8",  cat: "chips",  name: "Blank Transponder Chip Pack (ID46 / ID48)", price: 6500, was: null, img: "images/transponder-pack.jpg", tag: "", featured: false, inStock: true,
+      desc: "Pack of blank transponder chips for cloning and programming.",
+      features: ["ID46 / ID48 types", "For cloning & programming"] },
+    { id: "p9",  cat: "acc",    name: "Uncut Key Blade Set", price: 4500, was: null, img: "images/key-blades.jpg", tag: "", featured: false, inStock: true,
+      desc: "Assorted uncut key blades for cutting to match your vehicle profile.",
+      features: ["Uncut blades", "Assorted profiles"] },
+    { id: "p10", cat: "acc",    name: "CR2032 Key Battery Pack", price: 2500, was: null, img: "images/cr2032.jpg", tag: "", featured: false, inStock: true,
+      desc: "3V lithium coin batteries for key fobs and smart keys.",
+      features: ["CR2032 3V lithium", "Fits most key fobs"] },
+    { id: "p11", cat: "acc",    name: "Smart Key Replacement Shell", price: 3500, was: null, img: "images/key-shell.jpg", tag: "", featured: false, inStock: true,
+      desc: "Replacement outer shell for worn or cracked smart keys.",
+      features: ["Durable replacement case", "Confirm car model"] },
+    { id: "p12", cat: "acc",    name: "OBD Programming Cable", price: 15000, was: null, img: "images/obd-cable.jpg", tag: "", featured: false, inStock: true,
+      desc: "OBD cable for connecting programmers to the diagnostic port.",
+      features: ["OBD diagnostic connection", "For use with key programmers"] }
+  ];
+
+  /* Intentional SVG placeholder when an image file is not yet placed in /images/ */
+  function makeFallback(label) {
+    const safe = String(label || "PRODUCT IMAGE").slice(0, 22).toUpperCase();
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600"><rect width="600" height="600" fill="#12151B"/><rect x="24" y="24" width="552" height="552" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/><path d="M300 220v160M220 300h160" stroke="rgba(0,87,255,0.4)" stroke-width="1.5"/><circle cx="300" cy="300" r="56" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/><text x="300" y="420" text-anchor="middle" fill="#F5F7FA" font-family="sans-serif" font-size="14" font-weight="600" letter-spacing="3">${safe}</text><text x="300" y="446" text-anchor="middle" fill="rgba(245,247,250,0.45)" font-family="sans-serif" font-size="10" letter-spacing="2">IMAGE PLACEHOLDER</text></svg>`;
+    return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+  }
+
+  document.addEventListener("error", (e) => {
+    if (e.target.tagName === "IMG" && !e.target.dataset.fellback) {
+      e.target.dataset.fellback = "1";
+      e.target.src = makeFallback(e.target.dataset.fallback || e.target.alt);
+    }
+  }, true);
+
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const money = (n) => CONFIG.currency + Number(n || 0).toLocaleString("en-NG");
+  const catName = (id) => (CATS.find((c) => c.id === id) || {}).name || "";
+  const waNum = () => (CONFIG.whatsapp || "").replace(/\D/g, "");
+  const waLink = (t) => waNum() ? `https://wa.me/${waNum()}?text=${encodeURIComponent(t)}` : "#contact";
+  const hasWa = () => !!waNum();
+
+  function toast(msg) {
+    const el = document.createElement("div");
+    el.className = "toast";
+    el.textContent = msg;
+    $("#toasts").appendChild(el);
+    setTimeout(() => el.remove(), 3400);
+  }
+
+  const CART_KEY = "aid_mk3_cart_v1";
+  let cart = [];
+  try {
+    cart = JSON.parse(localStorage.getItem(CART_KEY) || "[]").filter((i) => PRODUCTS.some((p) => p.id === i.id));
+  } catch {
+    cart = [];
+  }
+  const saveCart = () => { try { localStorage.setItem(CART_KEY, JSON.stringify(cart)); } catch {} };
+  const cartCount = () => cart.reduce((s, i) => s + i.qty, 0);
+  const cartSub = () => cart.reduce((s, i) => {
+    const p = PRODUCTS.find((x) => x.id === i.id);
+    return s + (p ? p.price * i.qty : 0);
+  }, 0);
+  let shopCat = "all";
+
+  function observeReveals() {
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add("is-visible");
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    $$(".reveal").forEach((el) => obs.observe(el));
+  }
+
+  function applyWa() {
+    $$("[data-wa='general']").forEach((a) => a.href = waLink(`Hello ${CONFIG.brand}, I'd like to make an enquiry.`));
+    const disp = CONFIG.whatsappDisplay || (hasWa() ? "+" + waNum() : "Add WhatsApp number in CONFIG");
+    $("#c-wa").textContent = disp;
+    $("#c-loc").textContent = CONFIG.location;
+    $("#c-site").textContent = CONFIG.domain;
+    $("#c-email").textContent = CONFIG.email;
+    $("#c-email-row").classList.toggle("hidden", !CONFIG.email);
+    $("#f-wa").textContent = hasWa() ? disp : "";
+    $("#f-site").textContent = CONFIG.domain;
+    updateContactLink();
+  }
+
+  function updateContactLink() {
+    const n = $("#cnt-name").value.trim();
+    const t = $("#cnt-topic").value;
+    const m = $("#cnt-msg").value.trim();
+    $("#cnt-send").href = waLink(`Hello ${CONFIG.brand},\n${n ? "Name: " + n + "\n" : ""}Topic: ${t}\n${m}`.trim());
+  }
+  ["cnt-name", "cnt-topic", "cnt-msg"].forEach((id) => $("#" + id).addEventListener("input", updateContactLink));
+
+  function updateCompatLink() {
+    const mk = $("#cf-make").value.trim();
+    const md = $("#cf-model").value.trim();
+    const yr = $("#cf-year").value.trim();
+    $("#cf-send").href = waLink(`Hello ${CONFIG.brand}, please confirm key compatibility for:\nMake: ${mk || "—"}\nModel: ${md || "—"}\nYear: ${yr || "—"}`);
+  }
+  ["cf-make", "cf-model", "cf-year"].forEach((id) => $("#" + id).addEventListener("input", updateCompatLink));
+
+  function card(p) {
+    return `
+      <article class="card">
+        <a class="card-media" href="#product-${p.id}">
+          ${p.tag ? `<span class="badge">${esc(p.tag)}</span>` : ""}
+          <img src="${esc(p.img)}" data-fallback="${esc(p.name)}" alt="${esc(p.name)}" loading="lazy" />
+        </a>
+        <div class="card-body">
+          <span class="card-cat">${esc(catName(p.cat))}</span>
+          <h3><a href="#product-${p.id}">${esc(p.name)}</a></h3>
+          <div class="card-meta">
+            <span class="price">${money(p.price)}</span>
+            <span class="stock-tag ${p.inStock ? "" : "out"}">${p.inStock ? "In stock" : "Out of stock"}</span>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn btn-sm" data-add="${p.id}" ${p.inStock ? "" : "disabled"}>Add to Cart</button>
+            <a class="btn btn-sm btn-outline" href="#product-${p.id}">Details</a>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderHome() {
+    $("#home-cats").innerHTML = CATS.map((c) => `
+      <a class="cat-card" href="#shop" data-cat-link="${c.id}">
+        <div class="cat-media">
+          <img src="${esc(c.img)}" data-fallback="${esc(c.name)}" alt="${esc(c.name)}" loading="lazy" />
+        </div>
+        <div class="cat-info">
+          <h3>${esc(c.name)}</h3>
+          <p>${esc(c.blurb)}</p>
+        </div>
+      </a>
+    `).join("");
+    $("#home-featured").innerHTML = PRODUCTS.filter((p) => p.featured).slice(0, 8).map(card).join("");
+    const chips = CONFIG.countries.map((c) => `<span class="chip">${esc(c)}</span>`).join("");
+    $("#del-countries").innerHTML = chips;
+    updateCompatLink();
+    observeReveals();
+  }
+
+  function renderShop() {
+    const tabs = [{ id: "all", name: `All (${PRODUCTS.length})` }, ...CATS.map((c) => ({ id: c.id, name: c.name }))];
+    $("#shop-tabs").innerHTML = tabs.map((t) => `<button type="button" role="tab" aria-selected="${t.id === shopCat}" class="tab ${t.id === shopCat ? "active" : ""}" data-tab="${t.id}">${esc(t.name)}</button>`).join("");
+    const q = $("#shop-q").value.trim().toLowerCase();
+    const sort = $("#shop-sort").value;
+    let list = PRODUCTS.filter((p) => (shopCat === "all" || p.cat === shopCat) && (!q || `${p.name} ${p.desc} ${catName(p.cat)}`.toLowerCase().includes(q)));
+    if (sort === "asc") list.sort((a, b) => a.price - b.price);
+    if (sort === "desc") list.sort((a, b) => b.price - a.price);
+    $("#shop-meta").textContent = `${list.length} product${list.length === 1 ? "" : "s"}`;
+    $("#shop-grid").innerHTML = list.length ? list.map(card).join("") : `<div class="box" style="grid-column:1/-1;text-align:center;">No products match your search.</div>`;
+  }
+
+  function renderProduct(id) {
+    const p = PRODUCTS.find((x) => x.id === id);
+    if (!p) { location.hash = "#shop"; return; }
+    let qty = 1;
+    const ask = `Hello ${CONFIG.brand}, please confirm if "${p.name}" fits my car.\nMake / model / year: `;
+    const buy = `Hello ${CONFIG.brand}, I want to order:\n1 × ${p.name} — ${money(p.price)}`;
+    $("#pdp").innerHTML = `
+      <div class="pdp">
+        <div class="pdp-media"><img src="${esc(p.img)}" data-fallback="${esc(p.name)}" alt="${esc(p.name)}" /></div>
+        <div>
+          <span class="eyebrow">${esc(catName(p.cat))}</span>
+          <h1 class="section-title" style="margin:8px 0 12px;">${esc(p.name)}</h1>
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:16px;">
+            <span class="price" style="font-size:1.5rem;">${money(p.price)}</span>
+            <span class="stock-tag ${p.inStock ? "" : "out"}">${p.inStock ? "In stock" : "Out of stock"}</span>
+          </div>
+          <p style="color:var(--ink-muted);">${esc(p.desc)}</p>
+          <ul class="pdp-features">${p.features.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
+          <div class="pdp-actions">
+            <div class="qty">
+              <button type="button" id="qd" aria-label="Decrease quantity">&minus;</button>
+              <span id="qv">1</span>
+              <button type="button" id="qi" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" class="btn" id="pa" ${p.inStock ? "" : "disabled"}>Add to Cart</button>
+            <a class="btn btn-wa" href="${waLink(buy)}" target="_blank" rel="noopener">Order on WhatsApp</a>
+          </div>
+          <div class="compat-note">
+            Keys depend on vehicle specifications. <a class="text-link" href="${waLink(ask)}" target="_blank" rel="noopener">Confirm compatibility on WhatsApp</a> before paying.
+          </div>
+        </div>
+      </div>`;
+    $("#qd").onclick = () => { if (qty > 1) $("#qv").textContent = --qty; };
+    $("#qi").onclick = () => { $("#qv").textContent = ++qty; };
+    $("#pa").onclick = () => { addToCart(p.id, qty); openCart(); };
+    $("#pdp-related").innerHTML = PRODUCTS.filter((x) => x.id !== p.id).slice(0, 4).map(card).join("");
+  }
+
+  function renderCheckout() {
+    if (!$("#co-form")) return;
+    $("#co-items").innerHTML = cart.length
+      ? cart.map((i) => {
+          const p = PRODUCTS.find((x) => x.id === i.id);
+          return p ? `<div class="sum-line"><span>${esc(p.name)} &times; ${i.qty}</span><strong style="color:var(--obsidian);">${money(p.price * i.qty)}</strong></div>` : "";
+        }).join("")
+      : `<p style="font-size:0.9rem;color:var(--ink-muted);">Your cart is empty.</p>`;
+    $("#co-sub").textContent = money(cartSub());
+    $("#co-total").textContent = money(cartSub());
+  }
+
+  $("#co-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (!cart.length) return toast("Your cart is empty.");
+    const ref = "AID-" + Date.now().toString().slice(-6);
+    const lines = cart.map((i, n) => {
+      const p = PRODUCTS.find((x) => x.id === i.id);
+      return `${n + 1}. ${p.name} × ${i.qty} — ${money(p.price * i.qty)}`;
+    });
+    const text = [
+      `Hello ${CONFIG.brand}, order Ref ${ref}:`,
+      "", ...lines, "",
+      `Items total: ${money(cartSub())}`,
+      "Payment: Payment on delivery (if available)", "",
+      `Name: ${$("#co-name").value.trim()}`,
+      `Phone: ${$("#co-phone").value.trim()}`,
+      `Deliver to: ${$("#co-address").value.trim()}, ${$("#co-city").value.trim()}, ${$("#co-state").value.trim()}, ${$("#co-country").value}`,
+      $("#co-car").value.trim() ? `Vehicle: ${$("#co-car").value.trim()}` : "",
+      $("#co-notes").value.trim() ? `Notes: ${$("#co-notes").value.trim()}` : ""
+    ].filter(Boolean).join("\n");
+
+    $("#co-area").innerHTML = `
+      <div class="box" style="max-width:640px;margin:0 auto;text-align:center;">
+        <span class="eyebrow">Order Ready · Ref ${esc(ref)}</span>
+        <h2 class="section-title" style="margin:10px 0 8px;">Send on WhatsApp</h2>
+        <p style="color:var(--ink-muted);font-size:0.9rem;">Tap below to send your order message on WhatsApp for confirmation.</p>
+        <textarea class="field" rows="9" readonly style="margin:18px 0;">${esc(text)}</textarea>
+        <a class="btn btn-wa btn-full" href="${waLink(text)}" target="_blank" rel="noopener">Open WhatsApp &amp; Send</a>
+      </div>`;
+  });
+
+  function addToCart(id, qty = 1) {
+    const p = PRODUCTS.find((x) => x.id === id);
+    if (!p || !p.inStock) return;
+    const ex = cart.find((i) => i.id === id);
+    if (ex) ex.qty += qty; else cart.push({ id, qty });
+    saveCart();
+    $("#cart-count").textContent = cartCount();
+    renderCart();
+    toast(`Added "${p.name}" to cart.`);
+  }
+
+  function openCart() {
+    renderCart();
+    $("#cart-backdrop").classList.add("open");
+    $("#cart-backdrop").setAttribute("aria-hidden", "false");
+  }
+  function closeCart() {
+    $("#cart-backdrop").classList.remove("open");
+    $("#cart-backdrop").setAttribute("aria-hidden", "true");
+  }
+
+  function renderCart() {
+    const count = cartCount();
+    $("#cart-summary").textContent = `${count} item${count === 1 ? "" : "s"}`;
+    $("#cart-sub").textContent = money(cartSub());
+    $("#cart-items").innerHTML = cart.length ? cart.map((i, idx) => {
+      const p = PRODUCTS.find((x) => x.id === i.id);
+      if (!p) return "";
+      return `
+        <div class="crow">
+          <div class="cthumb"><img src="${esc(p.img)}" data-fallback="${esc(p.name)}" alt="${esc(p.name)}" /></div>
+          <div>
+            <strong style="font-size:0.88rem;display:block;line-height:1.3;">${esc(p.name)}</strong>
+            <div class="mini">
+              <button type="button" data-cd="${idx}" aria-label="Decrease quantity">&minus;</button>
+              <span>${i.qty}</span>
+              <button type="button" data-ci="${idx}" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+          <div style="text-align:right;">
+            <strong style="font-size:0.88rem;">${money(p.price * i.qty)}</strong><br />
+            <button type="button" class="rm" data-cr="${idx}">Remove</button>
+          </div>
+        </div>`;
+    }).join("") : `<p style="text-align:center;padding:48px 0;color:var(--ink-muted);">Your cart is empty.</p>`;
+  }
+
+  $("#cart-items").addEventListener("click", (e) => {
+    const t = e.target;
+    if (t.dataset.cd !== undefined) { const i = +t.dataset.cd; if (cart[i].qty > 1) cart[i].qty--; else cart.splice(i, 1); }
+    else if (t.dataset.ci !== undefined) cart[+t.dataset.ci].qty++;
+    else if (t.dataset.cr !== undefined) cart.splice(+t.dataset.cr, 1);
+    else return;
+    saveCart();
+    $("#cart-count").textContent = cartCount();
+    renderCart();
+  });
+
+  const VIEWS = ["home", "shop", "product", "checkout", "delivery", "contact"];
+  function route() {
+    let h = (location.hash || "#home").slice(1);
+    let view = h, pid = null, scrollTarget = null;
+
+    if (h === "categories") { view = "home"; scrollTarget = "#section-categories"; }
+    else if (h === "compatibility") { view = "home"; scrollTarget = "#section-compatibility"; }
+    else if (h.startsWith("product-")) { view = "product"; pid = h.slice(8); }
+
+    if (!VIEWS.includes(view)) view = "home";
+    VIEWS.forEach((v) => $("#view-" + v).classList.toggle("hidden", v !== view));
+    $$("[data-nav]").forEach((a) => a.classList.toggle("active", a.dataset.nav === (scrollTarget ? h : view)));
+
+    $("#mobile-menu").classList.remove("open");
+    $("#menu-btn").setAttribute("aria-expanded", "false");
+    closeCart();
+
+    if (view === "shop") renderShop();
+    if (view === "product") renderProduct(pid);
+    if (view === "checkout") renderCheckout();
+    applyWa();
+
+    if (scrollTarget) {
+      setTimeout(() => $(scrollTarget)?.scrollIntoView({ behavior: "smooth" }), 50);
+    } else {
+      window.scrollTo({ top: 0 });
+    }
+  }
+
+  window.addEventListener("hashchange", route);
+
+  document.addEventListener("click", (e) => {
+    const add = e.target.closest("[data-add]");
+    if (add) { addToCart(add.dataset.add); return; }
+    const tab = e.target.closest("[data-tab]");
+    if (tab) { shopCat = tab.dataset.tab; renderShop(); return; }
+    const cl = e.target.closest("[data-cat-link]");
+    if (cl) shopCat = cl.dataset.catLink;
+  });
+
+  ["shop-q", "shop-sort"].forEach((id) => $("#" + id).addEventListener("input", renderShop));
+  $("#open-cart").onclick = openCart;
+  $("#close-cart").onclick = closeCart;
+  $("#keep-shopping").onclick = closeCart;
+  $("#cart-backdrop").onclick = (e) => { if (e.target.id === "cart-backdrop") closeCart(); };
+  $("#go-checkout").onclick = () => {
+    if (!cart.length) return toast("Add an item to your cart first.");
+    location.hash = "#checkout";
+  };
+  $("#menu-btn").onclick = () => {
+    const open = $("#mobile-menu").classList.toggle("open");
+    $("#menu-btn").setAttribute("aria-expanded", String(open));
+  };
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      closeCart();
+      $("#mobile-menu").classList.remove("open");
+      $("#menu-btn").setAttribute("aria-expanded", "false");
+    }
+  });
+
+  $("#co-country").innerHTML = CONFIG.countries.map((c) => `<option>${esc(c)}</option>`).join("") + "<option>Other</option>";
+  $("#f-cats").innerHTML = CATS.map((c) => `<li><a href="#shop" data-cat-link="${c.id}">${esc(c.name)}</a></li>`).join("");
+  $("#cart-count").textContent = cartCount();
+  renderHome();
+  route();
+})();
+</script>
+</body>
+</html>
